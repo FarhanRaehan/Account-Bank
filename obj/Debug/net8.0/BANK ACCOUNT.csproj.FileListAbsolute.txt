@@ -1,0 +1,14 @@
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\bin\Debug\net8.0\BANK ACCOUNT.exe
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\bin\Debug\net8.0\BANK ACCOUNT.deps.json
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\bin\Debug\net8.0\BANK ACCOUNT.runtimeconfig.json
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\bin\Debug\net8.0\BANK ACCOUNT.dll
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\bin\Debug\net8.0\BANK ACCOUNT.pdb
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\obj\Debug\net8.0\BANK ACCOUNT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\obj\Debug\net8.0\BANK ACCOUNT.AssemblyInfoInputs.cache
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\obj\Debug\net8.0\BANK ACCOUNT.AssemblyInfo.cs
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\obj\Debug\net8.0\BANK ACCOUNT.csproj.CoreCompileInputs.cache
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\obj\Debug\net8.0\BANK ACCOUNT.dll
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\obj\Debug\net8.0\refint\BANK ACCOUNT.dll
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\obj\Debug\net8.0\BANK ACCOUNT.pdb
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\obj\Debug\net8.0\BANK ACCOUNT.genruntimeconfig.cache
+C:\Users\farha\OneDrive\Documents\TUGAS KULIAH\c#\obj\Debug\net8.0\ref\BANK ACCOUNT.dll
